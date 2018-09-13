@@ -10,4 +10,14 @@ Yes.
 3. [Windows Management Framework 3](https://www.microsoft.com/en-us/download/details.aspx?id=34595)
 4. [Strawberry Perl](http://strawberryperl.com/)
 
-A more detailed instructions on setting up IIS and Strawberry Perl is available at [PCAccessFree Installation](https://www.a1z.us/blog/2018/09/13/pcaccess/)
+A more detailed instructions on setting up IIS and Strawberry Perl is available at [PCAccessFree installation blog post](https://www.a1z.us/blog/2018/09/13/pcaccess/) 
+
+What programming languages are used to write this software?
+Perl, Powershell 3 for back end and HTML, CSS, JavaScript for front end.
+
+What JavaScript framework is used the create the theme?
+Bootstrap 4.1
+
+What Database is used?
+None.
+
